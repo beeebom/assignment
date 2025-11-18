@@ -1,6 +1,7 @@
 # PDF to JSON Converter
 
-Hey! This is a Python tool I built to extract text and tables from PDF files and convert them into clean, structured JSON. It's designed to handle real-world PDFs with all multi-column layouts, complex tables.
+Hi Satyam, this side. 
+This is a Python tool I built to extract text and tables from PDF files and convert them into clean, structured JSON. It's designed to handle real-world PDFs with all multi-column layouts, complex tables.
 
 
 ## Getting Started
@@ -8,7 +9,7 @@ Hey! This is a Python tool I built to extract text and tables from PDF files and
 To use it, just run:
 
 ```bash
-python pdf_to_json.py
+python asign.py
 ```
 
 This will process the default sample PDF. If you want to process your own files:
@@ -22,13 +23,9 @@ The project includes a comprehensive test document (`sample_document.pdf`) with 
 
 - **Page 1**: An invoice with a product table (numeric data, calculations)
 - **Page 2**: A research report with multi-column text layout and a statistics table
-- **Page 3**: Financial reports and employee data with intentional missing values
+- **Page 3**: Financial reports and employee data with intentionally missing values
 
-This sample PDF contains various edge cases—empty cells, multi-column text, different table formats, and mixed data types. You can use it to test the extraction script:
-
-```bash
-python pdf_to_json.py sample_document.pdf output.json
-```
+This sample PDF contains various edge cases, including empty cells, multi-column text, different table formats, and mixed data types. You can use it to test the extraction script:
 
 ## How It Works (The Methodology)
 
@@ -122,11 +119,11 @@ pip install pdfplumber pydantic
 ```
 
 
-And make sure Tesseract OCR is installed on your system if you want to use the OCR feature.
+Also, ensure that Tesseract OCR is installed on your system if you wish to utilise the OCR feature.
 
 ## Performance
 
-The script is pretty fast—most PDFs process in under a second per page. The column detection adds maybe 10-20 milliseconds, and the multi-strategy table extraction only tries additional methods if the first one fails.
+The script is quite fast—most PDFs are processed in under a second per page. The column detection adds maybe 10-20 milliseconds, and the multi-strategy table extraction only tries additional methods if the first one fails.
 
 I optimized it to avoid reading the same content multiple times, so even large documents process efficiently.
 
